@@ -65,6 +65,7 @@ const io = socketIo(server, {
       "https://mymiddleman.ng",
       "https://1ea518b60f04.ngrok-free.app",
       "http://localhost:3001",
+      "https://escrow-app-theta.vercel.app"
     ],
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     credentials: true,
@@ -203,7 +204,7 @@ const corsOptions = {
 };
 
 app.use(cors(corsOptions));
-app.options("*", cors(corsOptions));
+// app.options("*", cors(corsOptions));
 
 // Log response headers
 app.use((req, res, next) => {
