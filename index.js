@@ -196,6 +196,7 @@ const corsOptions = {
     "https://paywithsylo.com",
     "https://1ea518b60f04.ngrok-free.app",
     "http://localhost:3001",
+    "https://escrow-app-theta.vercel.app"
   ],
   methods: ["GET", "HEAD", "PUT", "PATCH", "POST", "DELETE", "OPTIONS"],
   credentials: true,
